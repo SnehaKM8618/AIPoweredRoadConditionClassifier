@@ -1,0 +1,3324 @@
+[
+  {
+    "label": "road-crack",
+    "confidence": 0.604,
+    "severity": "medium",
+    "bbox": {
+      "x": 341,
+      "y": 388,
+      "width": 139,
+      "height": 88
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:20:43.582096+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "f4446e78-d576-43da-a639-836b1f697b63"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.538,
+    "severity": "low",
+    "bbox": {
+      "x": 106,
+      "y": 266,
+      "width": 374,
+      "height": 115
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:20:43.582096+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "95974e2d-85f0-480d-b35e-ef8458297a62"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.567,
+    "severity": "low",
+    "bbox": {
+      "x": 326,
+      "y": 438,
+      "width": 154,
+      "height": 81
+    },
+    "latitude": 15.1274533,
+    "longitude": 75.4633733,
+    "timestamp": "2026-05-08T13:20:52.240300+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "fff255bc-83ff-4fdd-86c8-fb960bcbb87d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.691,
+    "severity": "medium",
+    "bbox": {
+      "x": 0,
+      "y": 233,
+      "width": 364,
+      "height": 78
+    },
+    "latitude": 15.1272751,
+    "longitude": 75.4634705,
+    "timestamp": "2026-05-08T13:20:57.114351+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "27ebe20d-43fe-4758-ab78-08e459b20f34"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.622,
+    "severity": "medium",
+    "bbox": {
+      "x": 317,
+      "y": 220,
+      "width": 163,
+      "height": 111
+    },
+    "latitude": 15.1272751,
+    "longitude": 75.4634705,
+    "timestamp": "2026-05-08T13:20:57.114351+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "81e447fe-62d9-4242-9abf-38b23f25a3ed"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.666,
+    "severity": "medium",
+    "bbox": {
+      "x": 0,
+      "y": 227,
+      "width": 357,
+      "height": 91
+    },
+    "latitude": 15.1272751,
+    "longitude": 75.4634828,
+    "timestamp": "2026-05-08T13:20:59.915943+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "9fca0a22-1a70-4fbd-88fc-e0c4bfa3c2e6"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.613,
+    "severity": "medium",
+    "bbox": {
+      "x": 306,
+      "y": 213,
+      "width": 174,
+      "height": 139
+    },
+    "latitude": 15.1272751,
+    "longitude": 75.4634828,
+    "timestamp": "2026-05-08T13:20:59.915943+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "3755c812-0a13-4cd3-b848-b473c725197c"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.667,
+    "severity": "medium",
+    "bbox": {
+      "x": 167,
+      "y": 179,
+      "width": 200,
+      "height": 205
+    },
+    "latitude": 15.1273878,
+    "longitude": 75.4633404,
+    "timestamp": "2026-05-08T13:21:32.594022+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "e5f370a1-e05b-423f-a5a6-fd5049bdb0a3"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.542,
+    "severity": "low",
+    "bbox": {
+      "x": 0,
+      "y": 310,
+      "width": 214,
+      "height": 217
+    },
+    "latitude": 15.1276532,
+    "longitude": 75.4631113,
+    "timestamp": "2026-05-08T13:22:37.279508+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "4ec4da2b-504b-49be-b218-74a8495c4bd0"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.578,
+    "severity": "low",
+    "bbox": {
+      "x": 170,
+      "y": 184,
+      "width": 96,
+      "height": 141
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:26:34.108040+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "d9f3c150-7682-434d-a35c-5e346006305f"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 168,
+      "y": 184,
+      "width": 99,
+      "height": 140
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:26:35.720948+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "054a7c2f-ff85-45b4-aa6a-04b1f36dfdd7"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.574,
+    "severity": "low",
+    "bbox": {
+      "x": 179,
+      "y": 229,
+      "width": 97,
+      "height": 135
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T13:26:48.262842+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "98d7790a-3a5c-4918-85fd-fad15bc5e85e"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.554,
+    "severity": "low",
+    "bbox": {
+      "x": 21,
+      "y": 226,
+      "width": 166,
+      "height": 141
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T13:26:48.262842+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "db5e8cf8-29f2-4ede-98c8-4feedbd919ea"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.526,
+    "severity": "low",
+    "bbox": {
+      "x": 164,
+      "y": 237,
+      "width": 77,
+      "height": 114
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T13:26:50.802211+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "222b9261-d664-4389-bd33-ae66c5a1955e"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.525,
+    "severity": "low",
+    "bbox": {
+      "x": 274,
+      "y": 236,
+      "width": 75,
+      "height": 124
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T13:26:50.802211+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "b732308c-1a8e-49cf-8ec2-115426ed64ce"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.74,
+    "severity": "medium",
+    "bbox": {
+      "x": 327,
+      "y": 329,
+      "width": 127,
+      "height": 31
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:28:37.106776+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "afe0948a-fdab-4bca-adcb-b5f9aa6b609f"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.787,
+    "severity": "medium",
+    "bbox": {
+      "x": 51,
+      "y": 307,
+      "width": 313,
+      "height": 55
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:35:32.697606+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "9cba9472-f95d-4456-ba30-f1519a607f6c"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.545,
+    "severity": "low",
+    "bbox": {
+      "x": 286,
+      "y": 505,
+      "width": 165,
+      "height": 135
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:35:35.149461+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "b5ae0a78-a4bd-4b27-8621-1c420d5a0605"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.715,
+    "severity": "medium",
+    "bbox": {
+      "x": 196,
+      "y": 307,
+      "width": 284,
+      "height": 93
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:35:40.179019+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "af52f0c9-c82f-400a-8c96-ed675ee98c05"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.559,
+    "severity": "low",
+    "bbox": {
+      "x": 0,
+      "y": 307,
+      "width": 158,
+      "height": 48
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:35:40.179019+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "ac2e8d7f-36da-4b75-a411-3ad778234533"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.715,
+    "severity": "medium",
+    "bbox": {
+      "x": 189,
+      "y": 307,
+      "width": 281,
+      "height": 83
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:35:42.867903+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "330ef0ff-a0ec-4aa4-abfd-698e0d301486"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.59,
+    "severity": "low",
+    "bbox": {
+      "x": 13,
+      "y": 307,
+      "width": 137,
+      "height": 46
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:35:42.867903+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8cbb9317-ce2d-4d91-8c9c-6dd8e3b013bd"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.816,
+    "severity": "high",
+    "bbox": {
+      "x": 105,
+      "y": 307,
+      "width": 259,
+      "height": 71
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:35:45.252095+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "deb49b0c-240a-445a-8c07-24e25bdb8332"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.769,
+    "severity": "medium",
+    "bbox": {
+      "x": 0,
+      "y": 307,
+      "width": 344,
+      "height": 55
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:36:05.141414+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "2f31bd04-a21c-4334-837d-498ea10a28ba"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.576,
+    "severity": "low",
+    "bbox": {
+      "x": 0,
+      "y": 454,
+      "width": 122,
+      "height": 39
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:36:12.894256+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "0cd5b144-f919-46ac-997e-cece482ef4cc"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.762,
+    "severity": "medium",
+    "bbox": {
+      "x": 0,
+      "y": 307,
+      "width": 401,
+      "height": 56
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:36:17.706549+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "c5f54085-e6b1-451a-8057-3e10c5b31bcc"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.9,
+    "severity": "high",
+    "bbox": {
+      "x": 0,
+      "y": 307,
+      "width": 145,
+      "height": 22
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:36:27.921715+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8a1ed3ed-dd18-40b3-a194-35923d895acb"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.705,
+    "severity": "medium",
+    "bbox": {
+      "x": 241,
+      "y": 307,
+      "width": 188,
+      "height": 19
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T13:36:37.832066+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "a6097d16-3736-4b07-a185-79b6a85aa98e"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.712,
+    "severity": "medium",
+    "bbox": {
+      "x": 201,
+      "y": 463,
+      "width": 162,
+      "height": 177
+    },
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2026-05-08T14:04:01.633936+00:00",
+    "detector_mode": "yolov8",
+    "id": "8a98a661-ee04-47f6-a7af-aeafeb36629b"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:49.013094+00:00",
+    "detector_mode": "yolov8",
+    "id": "a8758504-8d8b-4f49-9936-865a7e3038d3"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:49.013094+00:00",
+    "detector_mode": "yolov8",
+    "id": "b8ff0061-33f3-4309-a57b-c130bdbeecf6"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:52.228070+00:00",
+    "detector_mode": "yolov8",
+    "id": "4b988cf9-2b56-49a4-95c8-5ba4f2ffb59a"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:52.228070+00:00",
+    "detector_mode": "yolov8",
+    "id": "3b962a5f-ab38-477c-9066-111fe7d4d6ec"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:53.091989+00:00",
+    "detector_mode": "yolov8",
+    "id": "2e3f8598-d767-4cf9-8f44-1a41d2ecaf89"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:53.091989+00:00",
+    "detector_mode": "yolov8",
+    "id": "a68f220d-e5c1-4688-a155-68f4b862e609"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:55.508887+00:00",
+    "detector_mode": "yolov8",
+    "id": "8f4b705d-b273-4da6-b268-b92a60d9ddf0"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:05:55.508887+00:00",
+    "detector_mode": "yolov8",
+    "id": "e61c6f1f-3643-4fc9-890b-b8fbefdcea32"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:18.672860+00:00",
+    "detector_mode": "yolov8",
+    "id": "4401651b-b07e-401a-847e-c85c1871391e"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:18.672860+00:00",
+    "detector_mode": "yolov8",
+    "id": "a0aa2f41-fe30-4294-b3fa-759d850f26bb"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:19.008820+00:00",
+    "detector_mode": "yolov8",
+    "id": "9563a333-e6d1-456a-b1b3-4ae649542d16"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:19.008820+00:00",
+    "detector_mode": "yolov8",
+    "id": "8106d78b-4f51-4f4b-b4d1-b3054077bccf"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:20.407788+00:00",
+    "detector_mode": "yolov8",
+    "id": "50d40e05-53ed-447e-a9b8-88f47cf6a368"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:20.407788+00:00",
+    "detector_mode": "yolov8",
+    "id": "e0831332-9239-49d2-b598-6d23b54f3593"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:23.209480+00:00",
+    "detector_mode": "yolov8",
+    "id": "5b8c0181-51e1-4d4e-8363-6d137127a14b"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:23.209480+00:00",
+    "detector_mode": "yolov8",
+    "id": "4c621a73-39c5-4c1d-81f8-7892996fb535"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:25.673517+00:00",
+    "detector_mode": "yolov8",
+    "id": "bab1f242-f581-4fcc-81f7-fc70df2268f2"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:25.673517+00:00",
+    "detector_mode": "yolov8",
+    "id": "a7800e87-d5e5-432a-bec8-60e4d905d159"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 78,
+      "y": 463,
+      "width": 257,
+      "height": 177
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:28.296825+00:00",
+    "detector_mode": "yolov8",
+    "id": "7fc8ef36-97ab-4dff-96a5-cc86ef532d5e"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 36,
+      "y": 431,
+      "width": 171,
+      "height": 209
+    },
+    "latitude": 15.1299806,
+    "longitude": 75.4645133,
+    "timestamp": "2026-05-08T14:06:28.296825+00:00",
+    "detector_mode": "yolov8",
+    "id": "9d3ecf74-b7c2-4e89-8d5f-e6183de433cb"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.9,
+    "severity": "high",
+    "bbox": {
+      "x": 358,
+      "y": 307,
+      "width": 122,
+      "height": 19
+    },
+    "latitude": 15.1298141,
+    "longitude": 75.4619646,
+    "timestamp": "2026-05-08T14:06:46.813926+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "18c07ade-ea4d-47a4-80e4-26934bb6dc94"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.736,
+    "severity": "medium",
+    "bbox": {
+      "x": 307,
+      "y": 297,
+      "width": 170,
+      "height": 183
+    },
+    "latitude": 13.02387399239985,
+    "longitude": 74.9665796289947,
+    "timestamp": "2026-05-08T20:19:11.468761+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "93a6642d-cba9-4dd2-822e-d91bcbb91d8a"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.734,
+    "severity": "medium",
+    "bbox": {
+      "x": 305,
+      "y": 297,
+      "width": 171,
+      "height": 183
+    },
+    "latitude": 13.02387399239985,
+    "longitude": 74.9665796289947,
+    "timestamp": "2026-05-08T20:19:13.000561+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "dc1f9700-3dc4-47ec-a3b0-75ec90559036"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.74,
+    "severity": "medium",
+    "bbox": {
+      "x": 305,
+      "y": 297,
+      "width": 169,
+      "height": 183
+    },
+    "latitude": 13.02387399239985,
+    "longitude": 74.9665796289947,
+    "timestamp": "2026-05-08T20:19:15.021725+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "483e3864-3c6f-43ca-a66e-fb4cbb75bb5e"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.737,
+    "severity": "medium",
+    "bbox": {
+      "x": 267,
+      "y": 295,
+      "width": 202,
+      "height": 185
+    },
+    "latitude": 13.02387399239985,
+    "longitude": 74.9665796289947,
+    "timestamp": "2026-05-08T20:19:20.005294+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "630163d8-5b78-4751-8cdb-6e97e64fc8bc"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.746,
+    "severity": "medium",
+    "bbox": {
+      "x": 269,
+      "y": 295,
+      "width": 195,
+      "height": 185
+    },
+    "latitude": 13.02387399239985,
+    "longitude": 74.9665796289947,
+    "timestamp": "2026-05-08T20:19:23.114359+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "d2911860-7d2d-4b59-bb78-515e58d88f81"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.784,
+    "severity": "medium",
+    "bbox": {
+      "x": 270,
+      "y": 294,
+      "width": 175,
+      "height": 186
+    },
+    "latitude": 13.02387399239985,
+    "longitude": 74.9665796289947,
+    "timestamp": "2026-05-08T20:19:25.533227+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "0f13743f-1156-4144-a79b-32354e0cfb91"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.762,
+    "severity": "medium",
+    "bbox": {
+      "x": 270,
+      "y": 294,
+      "width": 182,
+      "height": 186
+    },
+    "latitude": 13.02387399239985,
+    "longitude": 74.9665796289947,
+    "timestamp": "2026-05-08T20:19:28.107713+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "43683c8d-6f50-4e8c-8763-e8aad346bba0"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.779,
+    "severity": "medium",
+    "bbox": {
+      "x": 277,
+      "y": 294,
+      "width": 174,
+      "height": 186
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:30.328053+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "76f34526-524e-4f8b-ba07-f2713eb35d36"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.765,
+    "severity": "medium",
+    "bbox": {
+      "x": 281,
+      "y": 293,
+      "width": 174,
+      "height": 187
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:32.957958+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "cbcbccba-232e-467c-bbd7-f02882a30b30"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.755,
+    "severity": "medium",
+    "bbox": {
+      "x": 321,
+      "y": 287,
+      "width": 191,
+      "height": 193
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:35.428812+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "23f48faa-9cee-468b-8b82-90788f17bf6d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.759,
+    "severity": "medium",
+    "bbox": {
+      "x": 302,
+      "y": 296,
+      "width": 171,
+      "height": 184
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:37.824131+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "a7fc5c85-8e52-42c5-8258-f53058bf3218"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.75,
+    "severity": "medium",
+    "bbox": {
+      "x": 289,
+      "y": 300,
+      "width": 167,
+      "height": 180
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:40.377669+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "fee48af6-b5cb-447e-b7fc-7889dde7e614"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.748,
+    "severity": "medium",
+    "bbox": {
+      "x": 270,
+      "y": 305,
+      "width": 163,
+      "height": 175
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:42.954107+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "4e4efcf3-0219-4fe0-8007-5101db3c3926"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.748,
+    "severity": "medium",
+    "bbox": {
+      "x": 276,
+      "y": 302,
+      "width": 167,
+      "height": 178
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:45.630689+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "b49e2127-f0a5-4db8-a622-2fa04092122d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.75,
+    "severity": "medium",
+    "bbox": {
+      "x": 276,
+      "y": 305,
+      "width": 163,
+      "height": 175
+    },
+    "latitude": 13.023684821721766,
+    "longitude": 74.96665842922121,
+    "timestamp": "2026-05-08T20:19:47.913154+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "115572d5-a9af-47a9-a732-9abf1026bd2f"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.866,
+    "severity": "high",
+    "bbox": {
+      "x": 286,
+      "y": 291,
+      "width": 176,
+      "height": 189
+    },
+    "latitude": 13.023816757402681,
+    "longitude": 74.96656524761217,
+    "timestamp": "2026-05-08T20:20:02.595868+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "a37242a4-63e7-449e-b39a-86036e881a28"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.552,
+    "severity": "low",
+    "bbox": {
+      "x": 351,
+      "y": 199,
+      "width": 219,
+      "height": 118
+    },
+    "latitude": 13.023803540830627,
+    "longitude": 74.96664302466395,
+    "timestamp": "2026-05-08T20:21:17.373655+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "d5398f66-c8f5-4669-a9d4-1e631f218237"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.765,
+    "severity": "medium",
+    "bbox": {
+      "x": 297,
+      "y": 295,
+      "width": 158,
+      "height": 185
+    },
+    "latitude": 13.023803540830627,
+    "longitude": 74.96664302466395,
+    "timestamp": "2026-05-08T20:21:32.297539+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8ee87bc3-bc60-4c0c-9f8c-d15be643b88a"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.776,
+    "severity": "medium",
+    "bbox": {
+      "x": 311,
+      "y": 300,
+      "width": 153,
+      "height": 180
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:21:46.004872+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "ae7a8498-aab3-4173-a4a6-904b53e8a061"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.774,
+    "severity": "medium",
+    "bbox": {
+      "x": 303,
+      "y": 293,
+      "width": 185,
+      "height": 187
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:21:48.505754+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "87dd437e-c516-401c-a294-bb580ab970f9"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.775,
+    "severity": "medium",
+    "bbox": {
+      "x": 278,
+      "y": 292,
+      "width": 171,
+      "height": 188
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:21:53.790560+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "9fcd981e-90cd-4d28-bb76-ccdca9f91255"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.773,
+    "severity": "medium",
+    "bbox": {
+      "x": 279,
+      "y": 295,
+      "width": 161,
+      "height": 185
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:21:58.496723+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "470610e9-871b-4905-ba9a-f9793e5c12a3"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.793,
+    "severity": "medium",
+    "bbox": {
+      "x": 278,
+      "y": 301,
+      "width": 156,
+      "height": 179
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:10.972227+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "99594cff-ed2f-4caa-8765-38e7f714580b"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.794,
+    "severity": "medium",
+    "bbox": {
+      "x": 279,
+      "y": 301,
+      "width": 155,
+      "height": 179
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:13.839017+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "cc16e423-3335-4e28-8efc-7b07bcea56fe"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.796,
+    "severity": "medium",
+    "bbox": {
+      "x": 282,
+      "y": 301,
+      "width": 155,
+      "height": 179
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:16.024036+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "e3decec1-ecd8-4a81-8362-e180412510ec"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.831,
+    "severity": "high",
+    "bbox": {
+      "x": 293,
+      "y": 293,
+      "width": 163,
+      "height": 187
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:18.485452+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "0bb16a17-ea27-40e5-a9ac-3f2845d45997"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.796,
+    "severity": "medium",
+    "bbox": {
+      "x": 283,
+      "y": 300,
+      "width": 160,
+      "height": 180
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:20.954296+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "2f40d1fd-8f68-44ed-bd6f-f064ce22d1a9"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.798,
+    "severity": "medium",
+    "bbox": {
+      "x": 279,
+      "y": 298,
+      "width": 161,
+      "height": 182
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:23.561187+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "fd1df290-13a9-4bde-bd22-ef31d516f047"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.798,
+    "severity": "medium",
+    "bbox": {
+      "x": 280,
+      "y": 298,
+      "width": 160,
+      "height": 182
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:25.967159+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "df2fcc30-2ced-4d28-8793-ac7bfbefe0f2"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.775,
+    "severity": "medium",
+    "bbox": {
+      "x": 254,
+      "y": 315,
+      "width": 168,
+      "height": 165
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:41.010985+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "fba6ab13-c69e-4bd5-b8e9-9fcd53b84754"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.791,
+    "severity": "medium",
+    "bbox": {
+      "x": 271,
+      "y": 330,
+      "width": 166,
+      "height": 150
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:43.498407+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "beff704e-4119-4184-ba46-db2cb870c0db"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.818,
+    "severity": "high",
+    "bbox": {
+      "x": 263,
+      "y": 306,
+      "width": 150,
+      "height": 174
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:46.358369+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "79d4aba3-7013-4c38-a5da-96c6e529db4d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.812,
+    "severity": "high",
+    "bbox": {
+      "x": 276,
+      "y": 307,
+      "width": 150,
+      "height": 173
+    },
+    "latitude": 13.02382214623254,
+    "longitude": 74.966662641577,
+    "timestamp": "2026-05-08T20:22:49.177073+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "765c2524-3c30-4e21-a4ed-09b9767f38ec"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.826,
+    "severity": "high",
+    "bbox": {
+      "x": 267,
+      "y": 302,
+      "width": 156,
+      "height": 178
+    },
+    "latitude": 13.023807978382745,
+    "longitude": 74.96664306570453,
+    "timestamp": "2026-05-08T20:22:51.590362+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8691ed86-f482-4219-855d-a63e9982c05b"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.815,
+    "severity": "high",
+    "bbox": {
+      "x": 299,
+      "y": 329,
+      "width": 145,
+      "height": 151
+    },
+    "latitude": 13.023807978382745,
+    "longitude": 74.96664306570453,
+    "timestamp": "2026-05-08T20:23:03.754115+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "adbbcc62-83c8-4a2b-976a-cfbcb49343a2"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.521,
+    "severity": "low",
+    "bbox": {
+      "x": 296,
+      "y": 134,
+      "width": 216,
+      "height": 98
+    },
+    "latitude": 13.023807978382745,
+    "longitude": 74.96664306570453,
+    "timestamp": "2026-05-08T20:23:18.870409+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "738dbbee-6e5e-4588-83ed-bda5612c6b90"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.552,
+    "severity": "low",
+    "bbox": {
+      "x": 380,
+      "y": 134,
+      "width": 171,
+      "height": 117
+    },
+    "latitude": 13.023807978382745,
+    "longitude": 74.96664306570453,
+    "timestamp": "2026-05-08T20:23:21.334542+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "75c54363-4c30-4f43-975a-61854967e312"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.838,
+    "severity": "high",
+    "bbox": {
+      "x": 234,
+      "y": 325,
+      "width": 153,
+      "height": 155
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:33.742476+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "9636236a-7f0f-4a78-ba25-d6c9881b4046"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.795,
+    "severity": "medium",
+    "bbox": {
+      "x": 280,
+      "y": 325,
+      "width": 151,
+      "height": 155
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:36.369058+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "90afaa05-6702-4703-a369-afd070d10c35"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.533,
+    "severity": "low",
+    "bbox": {
+      "x": 459,
+      "y": 408,
+      "width": 109,
+      "height": 72
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:36.369058+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "61150bf7-51ea-44a5-95c3-8ea233b11bf5"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.783,
+    "severity": "medium",
+    "bbox": {
+      "x": 271,
+      "y": 319,
+      "width": 162,
+      "height": 161
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:38.725462+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8fef3a45-b4d1-4d07-9400-60aa484ca609"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.591,
+    "severity": "low",
+    "bbox": {
+      "x": 445,
+      "y": 399,
+      "width": 123,
+      "height": 81
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:38.725462+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "4d9ba08b-5789-4ca6-aea2-0e8a0f2fc238"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.785,
+    "severity": "medium",
+    "bbox": {
+      "x": 268,
+      "y": 320,
+      "width": 159,
+      "height": 160
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:41.043692+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "ccc8c7d9-2afc-496b-998d-3f90ed0798e4"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.589,
+    "severity": "low",
+    "bbox": {
+      "x": 443,
+      "y": 401,
+      "width": 120,
+      "height": 79
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:41.043692+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "5532f915-2ea8-4a14-b255-0d542cf3efe3"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.782,
+    "severity": "medium",
+    "bbox": {
+      "x": 266,
+      "y": 321,
+      "width": 159,
+      "height": 159
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:43.515611+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "7b11d7cf-fca5-4662-80ac-e470a30423e0"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.592,
+    "severity": "low",
+    "bbox": {
+      "x": 443,
+      "y": 402,
+      "width": 115,
+      "height": 78
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:43.515611+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "1c65fcf4-fd9e-4d86-873a-9bd62ac8bdc4"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.778,
+    "severity": "medium",
+    "bbox": {
+      "x": 267,
+      "y": 322,
+      "width": 158,
+      "height": 158
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:46.023356+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "a9f03b81-4d59-48dd-a893-6fb6726032a3"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.58,
+    "severity": "low",
+    "bbox": {
+      "x": 446,
+      "y": 407,
+      "width": 110,
+      "height": 73
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:46.023356+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "6dec83e3-0647-43d2-a9c5-f345cdc8230e"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.776,
+    "severity": "medium",
+    "bbox": {
+      "x": 270,
+      "y": 322,
+      "width": 157,
+      "height": 158
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:48.688198+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "91a77b73-e16d-4832-be52-93a8abb06df2"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.571,
+    "severity": "low",
+    "bbox": {
+      "x": 446,
+      "y": 408,
+      "width": 107,
+      "height": 72
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:48.688198+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "e1f0dcf8-0814-4137-b888-261aa65e6b17"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.778,
+    "severity": "medium",
+    "bbox": {
+      "x": 275,
+      "y": 322,
+      "width": 155,
+      "height": 158
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:51.359037+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "0eee7a57-f861-4831-9a57-3bc41e2843f8"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.564,
+    "severity": "low",
+    "bbox": {
+      "x": 448,
+      "y": 411,
+      "width": 104,
+      "height": 69
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:51.359037+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "79ddbb75-c069-42bf-b16c-c3e365a28e9d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.776,
+    "severity": "medium",
+    "bbox": {
+      "x": 278,
+      "y": 323,
+      "width": 153,
+      "height": 157
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:53.827321+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "3f9e3a6f-153d-4a87-9690-8b665380dc06"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.55,
+    "severity": "low",
+    "bbox": {
+      "x": 449,
+      "y": 412,
+      "width": 107,
+      "height": 68
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:53.827321+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "e63864b4-e41b-4f81-aece-6c631ddfdf3b"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.781,
+    "severity": "medium",
+    "bbox": {
+      "x": 279,
+      "y": 323,
+      "width": 155,
+      "height": 157
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:56.230157+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "f913cc47-d597-4b92-b87c-0f469eb1093d"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.551,
+    "severity": "low",
+    "bbox": {
+      "x": 450,
+      "y": 416,
+      "width": 100,
+      "height": 64
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:56.230157+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "108ca8e1-d2f9-44f6-9d1d-0a9c9fbb619a"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.775,
+    "severity": "medium",
+    "bbox": {
+      "x": 283,
+      "y": 325,
+      "width": 152,
+      "height": 155
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:23:58.949221+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "2c5a9cb0-1540-4569-b0c3-c951e6157c82"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.774,
+    "severity": "medium",
+    "bbox": {
+      "x": 290,
+      "y": 327,
+      "width": 149,
+      "height": 153
+    },
+    "latitude": 13.023816834863622,
+    "longitude": 74.96660605643002,
+    "timestamp": "2026-05-08T20:24:01.214155+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "348677f4-626f-4610-aaec-87037644d557"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.607,
+    "severity": "medium",
+    "bbox": {
+      "x": 361,
+      "y": 379,
+      "width": 135,
+      "height": 101
+    },
+    "latitude": 13.023800355695247,
+    "longitude": 74.96666181479213,
+    "timestamp": "2026-05-08T21:59:37.253474+00:00",
+    "detector_mode": "yolov8-fallback",
+    "reported_by": "76022d78-151e-478b-a5fc-ab782f7407de",
+    "reporter_contact": "rr545434wed@gmail.com",
+    "id": "17a21636-e284-4001-befa-ffc57056feb4"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.6,
+    "severity": "medium",
+    "bbox": {
+      "x": 502,
+      "y": 272,
+      "width": 138,
+      "height": 96
+    },
+    "latitude": 13.023800355695247,
+    "longitude": 74.96666181479213,
+    "timestamp": "2026-05-08T21:59:37.253474+00:00",
+    "detector_mode": "yolov8-fallback",
+    "reported_by": "76022d78-151e-478b-a5fc-ab782f7407de",
+    "reporter_contact": "rr545434wed@gmail.com",
+    "id": "43a42a7e-b4a7-42b7-82c1-53681c93c874"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.553,
+    "severity": "low",
+    "bbox": {
+      "x": 260,
+      "y": 288,
+      "width": 156,
+      "height": 62
+    },
+    "latitude": 13.023800355695247,
+    "longitude": 74.96666181479213,
+    "timestamp": "2026-05-08T21:59:52.262588+00:00",
+    "detector_mode": "yolov8-fallback",
+    "reported_by": "76022d78-151e-478b-a5fc-ab782f7407de",
+    "reporter_contact": "rr545434wed@gmail.com",
+    "id": "962c2f0e-5d85-4368-9202-e74e18549a47"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.562,
+    "severity": "low",
+    "bbox": {
+      "x": 469,
+      "y": 160,
+      "width": 171,
+      "height": 110
+    },
+    "latitude": 13.023800355695247,
+    "longitude": 74.96666181479213,
+    "timestamp": "2026-05-08T22:00:08.511720+00:00",
+    "detector_mode": "yolov8-fallback",
+    "reported_by": "76022d78-151e-478b-a5fc-ab782f7407de",
+    "reporter_contact": "rr545434wed@gmail.com",
+    "id": "4e1c63f9-45dc-4c30-8b5f-adb549c136b6"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.52,
+    "severity": "low",
+    "bbox": {
+      "x": 492,
+      "y": 144,
+      "width": 148,
+      "height": 86
+    },
+    "latitude": 13.023800355695247,
+    "longitude": 74.96666181479213,
+    "timestamp": "2026-05-08T22:00:13.242386+00:00",
+    "detector_mode": "yolov8-fallback",
+    "reported_by": "76022d78-151e-478b-a5fc-ab782f7407de",
+    "reporter_contact": "rr545434wed@gmail.com",
+    "id": "03c54bf7-9818-4016-ab49-29627a78b3eb"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.559,
+    "severity": "low",
+    "bbox": {
+      "x": 343,
+      "y": 232,
+      "width": 67,
+      "height": 52
+    },
+    "latitude": 13.023841760228835,
+    "longitude": 74.96656780980275,
+    "timestamp": "2026-05-09T00:53:13.979955+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "cda50e02-dbfb-49f6-97fa-6b3f421da4a4"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.538,
+    "severity": "low",
+    "bbox": {
+      "x": 256,
+      "y": 143,
+      "width": 292,
+      "height": 80
+    },
+    "latitude": 13.023840954248607,
+    "longitude": 74.96654107676939,
+    "timestamp": "2026-05-09T02:46:52.292596+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "b154b15d-5bad-43d2-9fd9-3b0f1f3157da"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 494,
+      "y": 149,
+      "width": 146,
+      "height": 95
+    },
+    "latitude": 13.023840954248607,
+    "longitude": 74.96654107676939,
+    "timestamp": "2026-05-09T02:46:58.224082+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8a46544b-f2ab-4f0f-a9e5-1d40e59a2032"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.604,
+    "severity": "medium",
+    "bbox": {
+      "x": 0,
+      "y": 149,
+      "width": 278,
+      "height": 79
+    },
+    "latitude": 13.023840954248607,
+    "longitude": 74.96654107676939,
+    "timestamp": "2026-05-09T02:47:00.937462+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "93238432-ffbe-44f0-b4cf-61630ca2d5a5"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.548,
+    "severity": "low",
+    "bbox": {
+      "x": 452,
+      "y": 153,
+      "width": 188,
+      "height": 109
+    },
+    "latitude": 13.023840954248607,
+    "longitude": 74.96654107676939,
+    "timestamp": "2026-05-09T02:47:00.937462+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "0efd7c8b-4eb1-4e16-a087-11c5b830ed9d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.63,
+    "severity": "medium",
+    "bbox": {
+      "x": 31,
+      "y": 134,
+      "width": 205,
+      "height": 214
+    },
+    "latitude": 13.023832094095347,
+    "longitude": 74.96654751995818,
+    "timestamp": "2026-05-09T02:47:20.410463+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "509ade15-68aa-44e0-97b8-1d0f0c34a245"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.647,
+    "severity": "medium",
+    "bbox": {
+      "x": 44,
+      "y": 134,
+      "width": 219,
+      "height": 212
+    },
+    "latitude": 13.023832094095347,
+    "longitude": 74.96654751995818,
+    "timestamp": "2026-05-09T02:47:21.588506+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "88ca366a-5634-4a57-9bad-efa65eb473e8"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.645,
+    "severity": "medium",
+    "bbox": {
+      "x": 75,
+      "y": 134,
+      "width": 217,
+      "height": 213
+    },
+    "latitude": 13.023832094095347,
+    "longitude": 74.96654751995818,
+    "timestamp": "2026-05-09T02:47:25.827904+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "e572d702-3928-4837-bbdd-fd00a3c14097"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.573,
+    "severity": "low",
+    "bbox": {
+      "x": 79,
+      "y": 293,
+      "width": 208,
+      "height": 187
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:08.325991+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "5c99f7a4-3e63-4f80-981d-89ceae006609"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.716,
+    "severity": "medium",
+    "bbox": {
+      "x": 100,
+      "y": 134,
+      "width": 145,
+      "height": 130
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:10.303245+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "4ed6719a-5a0a-4ede-bfab-0d0d8512bc1f"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.676,
+    "severity": "medium",
+    "bbox": {
+      "x": 66,
+      "y": 134,
+      "width": 138,
+      "height": 161
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:37.774670+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "a244a79f-4146-4035-b7e1-11d111378eb3"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.576,
+    "severity": "low",
+    "bbox": {
+      "x": 71,
+      "y": 283,
+      "width": 199,
+      "height": 197
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:37.774670+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "c078580c-10c0-4878-9d17-165562b8d4a1"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.685,
+    "severity": "medium",
+    "bbox": {
+      "x": 61,
+      "y": 134,
+      "width": 136,
+      "height": 160
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:40.285746+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "97ed2570-7538-4d6e-bc95-8f5b22c06b11"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.678,
+    "severity": "medium",
+    "bbox": {
+      "x": 71,
+      "y": 134,
+      "width": 141,
+      "height": 155
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:42.784069+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "5229752b-b0b5-4341-874b-f7d20df18b21"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.577,
+    "severity": "low",
+    "bbox": {
+      "x": 70,
+      "y": 285,
+      "width": 247,
+      "height": 195
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:42.784069+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "d534655f-6d96-4d0e-9edb-99c5e2f626cb"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.577,
+    "severity": "low",
+    "bbox": {
+      "x": 72,
+      "y": 283,
+      "width": 243,
+      "height": 197
+    },
+    "latitude": 13.023903265486883,
+    "longitude": 74.96649018258098,
+    "timestamp": "2026-05-09T02:48:45.341615+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "5f7ba805-26d5-49f6-83af-f22f4122b1cd"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.592,
+    "severity": "low",
+    "bbox": {
+      "x": 438,
+      "y": 190,
+      "width": 202,
+      "height": 119
+    },
+    "latitude": 13.023842134856594,
+    "longitude": 74.96656106650312,
+    "timestamp": "2026-05-09T03:10:28.303080+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "90dc6cae-fd11-468d-b4c0-56d072184b6d"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.59,
+    "severity": "low",
+    "bbox": {
+      "x": 418,
+      "y": 213,
+      "width": 222,
+      "height": 117
+    },
+    "latitude": 13.023842134856594,
+    "longitude": 74.96656106650312,
+    "timestamp": "2026-05-09T03:10:37.244897+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "fceb936d-26a0-49a8-8e1a-f51be411c5e9"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.618,
+    "severity": "medium",
+    "bbox": {
+      "x": 399,
+      "y": 188,
+      "width": 241,
+      "height": 180
+    },
+    "latitude": 13.023842134856594,
+    "longitude": 74.96656106650312,
+    "timestamp": "2026-05-09T03:10:39.632157+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "14a876c2-b680-414f-bba6-e75291189d36"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.52,
+    "severity": "low",
+    "bbox": {
+      "x": 203,
+      "y": 221,
+      "width": 289,
+      "height": 106
+    },
+    "latitude": 13.023842134856594,
+    "longitude": 74.96656106650312,
+    "timestamp": "2026-05-09T03:10:49.583446+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "15dbd317-aba5-4de2-9c08-8660768a286c"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.58,
+    "severity": "low",
+    "bbox": {
+      "x": 409,
+      "y": 184,
+      "width": 231,
+      "height": 120
+    },
+    "latitude": 13.023842134856594,
+    "longitude": 74.96656106650312,
+    "timestamp": "2026-05-09T03:10:54.580658+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "9a548fab-9a83-4e40-9a65-295b52358728"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.523,
+    "severity": "low",
+    "bbox": {
+      "x": 479,
+      "y": 364,
+      "width": 161,
+      "height": 59
+    },
+    "latitude": 13.023842134856594,
+    "longitude": 74.96656106650312,
+    "timestamp": "2026-05-09T03:10:54.580658+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8a170a4d-1565-4f8b-9436-f3acc209bf0c"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.55,
+    "severity": "low",
+    "bbox": {
+      "x": 411,
+      "y": 205,
+      "width": 229,
+      "height": 109
+    },
+    "latitude": 13.023842134856594,
+    "longitude": 74.96656106650312,
+    "timestamp": "2026-05-09T03:10:57.148517+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "27c7e427-41c2-4efe-8c67-5b05d13e1f1a"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.561,
+    "severity": "low",
+    "bbox": {
+      "x": 123,
+      "y": 418,
+      "width": 82,
+      "height": 62
+    },
+    "latitude": 13.023807130954438,
+    "longitude": 74.96663061516348,
+    "timestamp": "2026-05-09T03:12:07.177689+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "3dc35bd5-a001-4fcd-bf82-9461479a5f9a"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.556,
+    "severity": "low",
+    "bbox": {
+      "x": 0,
+      "y": 331,
+      "width": 261,
+      "height": 132
+    },
+    "latitude": 13.023778430873332,
+    "longitude": 74.96662983090202,
+    "timestamp": "2026-05-09T03:13:39.798663+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "f186815d-d1c5-47bd-b9e9-1896578ead14"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.6,
+    "severity": "low",
+    "bbox": {
+      "x": 412,
+      "y": 134,
+      "width": 179,
+      "height": 114
+    },
+    "latitude": 13.023861547088634,
+    "longitude": 74.96657697440006,
+    "timestamp": "2026-05-09T03:15:07.070502+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "0d586e27-30e9-41db-a4d6-7792bbc4030d"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.553,
+    "severity": "low",
+    "bbox": {
+      "x": 503,
+      "y": 246,
+      "width": 137,
+      "height": 107
+    },
+    "latitude": 13.023861547088634,
+    "longitude": 74.96657697440006,
+    "timestamp": "2026-05-09T03:15:07.070502+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "26675a9e-31b5-4b78-a24f-fd68830b1d9a"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.552,
+    "severity": "low",
+    "bbox": {
+      "x": 393,
+      "y": 375,
+      "width": 175,
+      "height": 105
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:18:33.061890+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "46535cc8-40c2-4bb6-a193-6ac1d48fb185"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.657,
+    "severity": "medium",
+    "bbox": {
+      "x": 444,
+      "y": 350,
+      "width": 119,
+      "height": 130
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:18:59.498719+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "f39b3281-14d7-4d10-99c9-ca5dc720a396"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.677,
+    "severity": "medium",
+    "bbox": {
+      "x": 286,
+      "y": 230,
+      "width": 160,
+      "height": 41
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:19:02.495174+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "d14fc09f-dd5f-4489-b230-a27b22347cec"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.579,
+    "severity": "low",
+    "bbox": {
+      "x": 377,
+      "y": 330,
+      "width": 136,
+      "height": 150
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:19:02.495174+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "58b23af2-ba00-4262-80be-3c24d851ca1f"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.671,
+    "severity": "medium",
+    "bbox": {
+      "x": 454,
+      "y": 318,
+      "width": 155,
+      "height": 162
+    },
+    "latitude": 13.02386766136999,
+    "longitude": 74.96654855385026,
+    "timestamp": "2026-05-09T03:19:08.014423+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "fdc48b00-5985-4911-be60-a73b323bf548"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.588,
+    "severity": "low",
+    "bbox": {
+      "x": 262,
+      "y": 230,
+      "width": 190,
+      "height": 66
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:19:12.232555+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "c005d8e3-9295-4015-b5cb-6314878bc420"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.528,
+    "severity": "low",
+    "bbox": {
+      "x": 437,
+      "y": 193,
+      "width": 37,
+      "height": 35
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:19:38.855485+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "da859cfe-7c2d-403d-91f3-04292a0fc931"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.784,
+    "severity": "medium",
+    "bbox": {
+      "x": 92,
+      "y": 230,
+      "width": 128,
+      "height": 35
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:19:43.220296+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "7ba75a7c-765b-4c77-b463-44147b5266ab"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.543,
+    "severity": "low",
+    "bbox": {
+      "x": 341,
+      "y": 378,
+      "width": 117,
+      "height": 102
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:23:28.103572+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "32682079-250f-4903-8029-ebf878916dfd"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.539,
+    "severity": "low",
+    "bbox": {
+      "x": 351,
+      "y": 392,
+      "width": 123,
+      "height": 88
+    },
+    "latitude": 13.02380458834242,
+    "longitude": 74.96670070031868,
+    "timestamp": "2026-05-09T03:23:28.836921+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "c3892852-a8bb-4746-ada5-1ee3ca33fda2"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.53,
+    "severity": "low",
+    "bbox": {
+      "x": 341,
+      "y": 406,
+      "width": 110,
+      "height": 74
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:23:30.475788+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "9d5ec5a2-0d80-46a3-916b-dc198ec94e16"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.529,
+    "severity": "low",
+    "bbox": {
+      "x": 343,
+      "y": 406,
+      "width": 117,
+      "height": 74
+    },
+    "latitude": 13.02380458834242,
+    "longitude": 74.96670070031868,
+    "timestamp": "2026-05-09T03:23:31.767132+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "37e0ee89-4844-4154-99c3-3063931318f9"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.532,
+    "severity": "low",
+    "bbox": {
+      "x": 319,
+      "y": 367,
+      "width": 104,
+      "height": 113
+    },
+    "latitude": 13.02380458834242,
+    "longitude": 74.96670070031868,
+    "timestamp": "2026-05-09T03:23:34.331618+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "450f16a5-0427-473b-8604-4be6a79214ac"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.541,
+    "severity": "low",
+    "bbox": {
+      "x": 268,
+      "y": 306,
+      "width": 149,
+      "height": 174
+    },
+    "latitude": 13.02380458834242,
+    "longitude": 74.96670070031868,
+    "timestamp": "2026-05-09T03:23:36.326600+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8efaada7-a7e4-484f-8fef-bbd1f0155e7b"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.562,
+    "severity": "low",
+    "bbox": {
+      "x": 441,
+      "y": 405,
+      "width": 122,
+      "height": 75
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:25:48.321492+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "92bae653-3c6e-4a7b-b954-1106c1c04bad"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.562,
+    "severity": "low",
+    "bbox": {
+      "x": 353,
+      "y": 333,
+      "width": 200,
+      "height": 147
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:25:53.620951+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8b5b5392-3c07-403d-aa3a-e942d2c9a706"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.614,
+    "severity": "medium",
+    "bbox": {
+      "x": 134,
+      "y": 420,
+      "width": 193,
+      "height": 60
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:26:34.375287+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "9b29e5fb-1fa0-482c-baca-2b5eff6f4ac7"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.634,
+    "severity": "medium",
+    "bbox": {
+      "x": 127,
+      "y": 416,
+      "width": 185,
+      "height": 64
+    },
+    "latitude": 13.023779140406834,
+    "longitude": 74.96667086082478,
+    "timestamp": "2026-05-09T03:26:42.006145+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "51423fcf-f7f0-474d-98c1-206d94781e56"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.64,
+    "severity": "medium",
+    "bbox": {
+      "x": 132,
+      "y": 417,
+      "width": 187,
+      "height": 63
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:26:43.021823+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "0ba7f9c9-e534-46d5-a17e-5e56a6da03d9"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.574,
+    "severity": "low",
+    "bbox": {
+      "x": 16,
+      "y": 407,
+      "width": 333,
+      "height": 73
+    },
+    "latitude": 13.023841705750273,
+    "longitude": 74.96659474359313,
+    "timestamp": "2026-05-09T03:29:04.373145+00:00",
+    "detector_mode": "yolov8",
+    "id": "670de690-fcb6-4cd6-9744-f29805c24f00"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.712,
+    "severity": "medium",
+    "bbox": {
+      "x": 0,
+      "y": 216,
+      "width": 337,
+      "height": 95
+    },
+    "latitude": 13.02384365550518,
+    "longitude": 74.96667549850507,
+    "timestamp": "2026-05-09T03:30:49.819305+00:00",
+    "detector_mode": "yolov8",
+    "id": "a0332a29-5bea-4ecc-a5c4-d0ff33e732de"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.55,
+    "severity": "low",
+    "bbox": {
+      "x": 254,
+      "y": 224,
+      "width": 97,
+      "height": 93
+    },
+    "latitude": 13.02385256557377,
+    "longitude": 74.96668582018442,
+    "timestamp": "2026-05-09T03:32:05.401479+00:00",
+    "detector_mode": "yolov8",
+    "id": "46f6a64c-2459-4e47-b2b0-580619116bca"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.709,
+    "severity": "medium",
+    "bbox": {
+      "x": 91,
+      "y": 417,
+      "width": 213,
+      "height": 63
+    },
+    "latitude": 13.023836393509082,
+    "longitude": 74.96665440388196,
+    "timestamp": "2026-05-09T04:23:43.276408+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "beb13171-3b60-4f4d-b4a4-1e8cf37eddb5"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.622,
+    "severity": "medium",
+    "bbox": {
+      "x": 96,
+      "y": 426,
+      "width": 279,
+      "height": 54
+    },
+    "latitude": 13.023848924829712,
+    "longitude": 74.96663881130394,
+    "timestamp": "2026-05-09T04:23:49.481592+00:00",
+    "detector_mode": "yolov8",
+    "id": "cdc8b1f5-a39b-40b9-bd80-d181fcc23066"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.577,
+    "severity": "low",
+    "bbox": {
+      "x": 209,
+      "y": 134,
+      "width": 320,
+      "height": 85
+    },
+    "latitude": 13.023848924829712,
+    "longitude": 74.96663881130394,
+    "timestamp": "2026-05-09T04:23:49.481592+00:00",
+    "detector_mode": "yolov8",
+    "id": "4051890a-899e-41c3-a3da-7fd397364529"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.544,
+    "severity": "low",
+    "bbox": {
+      "x": 207,
+      "y": 134,
+      "width": 308,
+      "height": 131
+    },
+    "latitude": 13.023848924829712,
+    "longitude": 74.96663881130394,
+    "timestamp": "2026-05-09T04:24:31.353115+00:00",
+    "detector_mode": "yolov8",
+    "id": "a8aa8c5b-1719-4f1c-a6da-12b33372df6e"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.543,
+    "severity": "low",
+    "bbox": {
+      "x": 507,
+      "y": 154,
+      "width": 133,
+      "height": 133
+    },
+    "latitude": 13.023957057313494,
+    "longitude": 74.96636443642556,
+    "timestamp": "2026-05-09T04:36:38.030385+00:00",
+    "detector_mode": "yolov8",
+    "id": "bfd1bb05-a86f-4ae9-9346-2898f55b74e1"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.612,
+    "severity": "medium",
+    "bbox": {
+      "x": 329,
+      "y": 230,
+      "width": 128,
+      "height": 39
+    },
+    "latitude": 13.023957057313494,
+    "longitude": 74.96636443642556,
+    "timestamp": "2026-05-09T04:36:47.852080+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "e7997bd4-eef9-4c0e-a1b5-f5d899b794cf"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.595,
+    "severity": "low",
+    "bbox": {
+      "x": 281,
+      "y": 293,
+      "width": 120,
+      "height": 40
+    },
+    "latitude": 13.023957057313494,
+    "longitude": 74.96636443642556,
+    "timestamp": "2026-05-09T04:36:47.852080+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "cf4e1b3b-c311-4482-b761-203e902b5c8d"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.578,
+    "severity": "low",
+    "bbox": {
+      "x": 50,
+      "y": 230,
+      "width": 123,
+      "height": 35
+    },
+    "latitude": 13.023957057313494,
+    "longitude": 74.96636443642556,
+    "timestamp": "2026-05-09T04:36:47.852080+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "29dc590a-f831-4321-bf75-4b3d680ca18d"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.586,
+    "severity": "low",
+    "bbox": {
+      "x": 364,
+      "y": 298,
+      "width": 119,
+      "height": 40
+    },
+    "latitude": 13.023957057313494,
+    "longitude": 74.96636443642556,
+    "timestamp": "2026-05-09T04:36:50.649409+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "112b3e99-c900-44ad-a231-e7c957f86fcd"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.571,
+    "severity": "low",
+    "bbox": {
+      "x": 128,
+      "y": 230,
+      "width": 157,
+      "height": 44
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:07.852719+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "b6197d40-c8c5-47d8-a74a-cd04b0c0c15f"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.676,
+    "severity": "medium",
+    "bbox": {
+      "x": 25,
+      "y": 343,
+      "width": 124,
+      "height": 12
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:12.850369+00:00",
+    "detector_mode": "yolov8",
+    "id": "8e076fba-30b1-445b-ad29-8ea5560d6013"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.588,
+    "severity": "low",
+    "bbox": {
+      "x": 178,
+      "y": 370,
+      "width": 147,
+      "height": 110
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:12.850369+00:00",
+    "detector_mode": "yolov8",
+    "id": "b03bfd42-4eb5-4214-957b-6622b31f5d74"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.541,
+    "severity": "low",
+    "bbox": {
+      "x": 319,
+      "y": 379,
+      "width": 107,
+      "height": 101
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:12.850369+00:00",
+    "detector_mode": "yolov8",
+    "id": "9f6870f6-6c8c-4acd-a33c-95af0b8717c2"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.58,
+    "severity": "low",
+    "bbox": {
+      "x": 421,
+      "y": 141,
+      "width": 219,
+      "height": 176
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:22.772649+00:00",
+    "detector_mode": "yolov8",
+    "id": "924b237b-5d96-41a0-81a6-e105abffb622"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.547,
+    "severity": "low",
+    "bbox": {
+      "x": 0,
+      "y": 156,
+      "width": 134,
+      "height": 58
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:25.500672+00:00",
+    "detector_mode": "yolov8",
+    "id": "5eade47e-814f-47c3-bb75-3cdff97fbc08"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.581,
+    "severity": "low",
+    "bbox": {
+      "x": 159,
+      "y": 230,
+      "width": 148,
+      "height": 40
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:27.815988+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "8b31e2d9-1075-43f0-af52-6263c236e4f0"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.65,
+    "severity": "medium",
+    "bbox": {
+      "x": 31,
+      "y": 360,
+      "width": 376,
+      "height": 120
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:30.931311+00:00",
+    "detector_mode": "yolov8",
+    "id": "949d4049-eed9-4379-ad68-6520576bd9d0"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.56,
+    "severity": "low",
+    "bbox": {
+      "x": 137,
+      "y": 370,
+      "width": 147,
+      "height": 110
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:37:58.264892+00:00",
+    "detector_mode": "yolov8",
+    "id": "c0fbd3e1-3643-4c10-90fb-3197c1e42fad"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.521,
+    "severity": "low",
+    "bbox": {
+      "x": 238,
+      "y": 419,
+      "width": 132,
+      "height": 61
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:07.355144+00:00",
+    "detector_mode": "yolov8",
+    "id": "793c54ab-a5e5-4063-a99a-973914262311"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.557,
+    "severity": "low",
+    "bbox": {
+      "x": 232,
+      "y": 413,
+      "width": 162,
+      "height": 67
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:09.840434+00:00",
+    "detector_mode": "yolov8",
+    "id": "6c2da592-3024-46fb-9480-9b01cdbf9ee7"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.527,
+    "severity": "low",
+    "bbox": {
+      "x": 236,
+      "y": 420,
+      "width": 146,
+      "height": 60
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:12.344096+00:00",
+    "detector_mode": "yolov8",
+    "id": "7e0de38c-8e86-48f6-914e-30fd870472d7"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.521,
+    "severity": "low",
+    "bbox": {
+      "x": 232,
+      "y": 414,
+      "width": 149,
+      "height": 66
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:14.830100+00:00",
+    "detector_mode": "yolov8",
+    "id": "88953066-af6c-452f-bef7-de27903c4a20"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.546,
+    "severity": "low",
+    "bbox": {
+      "x": 219,
+      "y": 403,
+      "width": 164,
+      "height": 77
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:17.360558+00:00",
+    "detector_mode": "yolov8",
+    "id": "bdd9912d-9fac-44b2-9b31-c6dc09eeba60"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.525,
+    "severity": "low",
+    "bbox": {
+      "x": 238,
+      "y": 420,
+      "width": 145,
+      "height": 60
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:19.817050+00:00",
+    "detector_mode": "yolov8",
+    "id": "1e795bab-9074-4af4-95f2-972ed86fb748"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.561,
+    "severity": "low",
+    "bbox": {
+      "x": 247,
+      "y": 411,
+      "width": 150,
+      "height": 69
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:22.395904+00:00",
+    "detector_mode": "yolov8",
+    "id": "58313881-9a7e-4b89-bc1e-30dd824112ce"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.564,
+    "severity": "low",
+    "bbox": {
+      "x": 240,
+      "y": 407,
+      "width": 160,
+      "height": 73
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:24.830677+00:00",
+    "detector_mode": "yolov8",
+    "id": "b2fecf45-561c-4d6b-bb40-03cbb6a06194"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.561,
+    "severity": "low",
+    "bbox": {
+      "x": 237,
+      "y": 415,
+      "width": 150,
+      "height": 65
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:27.445257+00:00",
+    "detector_mode": "yolov8",
+    "id": "221f04cc-5c77-40bc-9609-12b824bda260"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.563,
+    "severity": "low",
+    "bbox": {
+      "x": 239,
+      "y": 412,
+      "width": 144,
+      "height": 68
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:29.894851+00:00",
+    "detector_mode": "yolov8",
+    "id": "6984f7b3-04ed-47f6-a9b8-c595a5adb732"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.558,
+    "severity": "low",
+    "bbox": {
+      "x": 255,
+      "y": 416,
+      "width": 149,
+      "height": 64
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:32.325990+00:00",
+    "detector_mode": "yolov8",
+    "id": "b45ff83f-bfac-4cbf-a292-e00ac084b74d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.562,
+    "severity": "low",
+    "bbox": {
+      "x": 248,
+      "y": 415,
+      "width": 151,
+      "height": 65
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:34.847682+00:00",
+    "detector_mode": "yolov8",
+    "id": "30a99583-61d8-4041-86f9-443d03f39aa5"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.572,
+    "severity": "low",
+    "bbox": {
+      "x": 252,
+      "y": 411,
+      "width": 151,
+      "height": 69
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:37.351974+00:00",
+    "detector_mode": "yolov8",
+    "id": "8999de9b-6c67-4654-aeab-4622547b7169"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.557,
+    "severity": "low",
+    "bbox": {
+      "x": 248,
+      "y": 415,
+      "width": 149,
+      "height": 65
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:39.826696+00:00",
+    "detector_mode": "yolov8",
+    "id": "241956d6-0b03-4b21-99a2-7dda8e08a22d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.556,
+    "severity": "low",
+    "bbox": {
+      "x": 246,
+      "y": 416,
+      "width": 149,
+      "height": 64
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:42.296093+00:00",
+    "detector_mode": "yolov8",
+    "id": "1e939b8b-03fa-4181-a27d-3f038a3af00a"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.576,
+    "severity": "low",
+    "bbox": {
+      "x": 254,
+      "y": 406,
+      "width": 149,
+      "height": 74
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:44.800602+00:00",
+    "detector_mode": "yolov8",
+    "id": "9aef9ae0-7e24-400c-adf1-06403cb2761d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.562,
+    "severity": "low",
+    "bbox": {
+      "x": 250,
+      "y": 414,
+      "width": 148,
+      "height": 66
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:49.788624+00:00",
+    "detector_mode": "yolov8",
+    "id": "1cdc3a84-6154-416b-9ca5-6081982fea56"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.573,
+    "severity": "low",
+    "bbox": {
+      "x": 254,
+      "y": 410,
+      "width": 149,
+      "height": 70
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:52.319965+00:00",
+    "detector_mode": "yolov8",
+    "id": "3aceda33-5a3a-42e1-9d0f-67d1edd2ece4"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.561,
+    "severity": "low",
+    "bbox": {
+      "x": 256,
+      "y": 411,
+      "width": 147,
+      "height": 69
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:38:54.798893+00:00",
+    "detector_mode": "yolov8",
+    "id": "8058ee06-819d-436c-92af-54c319a6ab7d"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.54,
+    "severity": "low",
+    "bbox": {
+      "x": 255,
+      "y": 413,
+      "width": 143,
+      "height": 67
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:39:04.804181+00:00",
+    "detector_mode": "yolov8",
+    "id": "b0fd60ca-aaeb-4a13-9f44-1bdcaee32757"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.591,
+    "severity": "low",
+    "bbox": {
+      "x": 0,
+      "y": 230,
+      "width": 174,
+      "height": 59
+    },
+    "latitude": 13.024036721900698,
+    "longitude": 74.96633797928723,
+    "timestamp": "2026-05-09T04:41:52.841576+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "932b403c-50d5-4446-890e-76c95d734fd3"
+  },
+  {
+    "label": "road-crack",
+    "confidence": 0.583,
+    "severity": "low",
+    "bbox": {
+      "x": 250,
+      "y": 331,
+      "width": 241,
+      "height": 56
+    },
+    "latitude": 13.024036721900698,
+    "longitude": 74.96633797928723,
+    "timestamp": "2026-05-09T04:42:16.721247+00:00",
+    "detector_mode": "yolov8",
+    "id": "3d46942a-e211-4b51-abd9-15628ce32867"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.654,
+    "severity": "medium",
+    "bbox": {
+      "x": 221,
+      "y": 245,
+      "width": 154,
+      "height": 49
+    },
+    "latitude": 13.024036721900698,
+    "longitude": 74.96633797928723,
+    "timestamp": "2026-05-09T04:42:19.414191+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "98acd5ac-71c1-49fc-b6f5-69b128d1316b"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.66,
+    "severity": "medium",
+    "bbox": {
+      "x": 0,
+      "y": 197,
+      "width": 268,
+      "height": 124
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:43:03.271254+00:00",
+    "detector_mode": "yolov8",
+    "id": "1112d6f2-5007-4d8d-a8e3-15d5999ffc95"
+  },
+  {
+    "label": "speed-breaker",
+    "confidence": 0.787,
+    "severity": "medium",
+    "bbox": {
+      "x": 303,
+      "y": 240,
+      "width": 132,
+      "height": 47
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:43:05.890684+00:00",
+    "detector_mode": "yolov8-fallback",
+    "id": "e0883fa7-9fd4-48bb-9cf7-f29694d9ec26"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.545,
+    "severity": "low",
+    "bbox": {
+      "x": 224,
+      "y": 418,
+      "width": 136,
+      "height": 62
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:43:08.454389+00:00",
+    "detector_mode": "yolov8",
+    "id": "371bd2ce-8a32-43fa-b791-3c7330b2a93e"
+  },
+  {
+    "label": "pothole",
+    "confidence": 0.523,
+    "severity": "low",
+    "bbox": {
+      "x": 216,
+      "y": 418,
+      "width": 139,
+      "height": 62
+    },
+    "latitude": 13.02401125501058,
+    "longitude": 74.96634453853599,
+    "timestamp": "2026-05-09T04:43:11.607892+00:00",
+    "detector_mode": "yolov8",
+    "id": "6ec73beb-edea-4c26-b95b-74012e573de2"
+  }
+]

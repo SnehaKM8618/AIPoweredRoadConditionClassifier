@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Road Hazard Detection Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="icon" type="image/svg+xml" href="../static/favicon.svg" />
+    <link rel="stylesheet" href="../static/css/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero" id="dashboard">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow">AI Smart Road Monitoring</p>
+          <h1 data-i18n="heroTitle">Real-Time Road Hazard Detection and Driver Alert System</h1>
+          <p class="lead" data-i18n="heroLead">
+            Live camera analysis, instant speech warnings, GPS-tagged hazard reports, and an
+            interactive monitoring dashboard in one Flask application.
+          </p>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to white theme" data-i18n="whiteTheme">
+            White Theme
+          </button>
+        </div>
+        <div class="status-card">
+          <div class="status-row">
+            <span data-i18n="systemStatus">System status</span>
+            <strong id="system-status">Checking...</strong>
+          </div>
+          <div class="status-row">
+            <span data-i18n="detectorMode">Detector mode</span>
+            <strong id="detector-mode">-</strong>
+          </div>
+          <div class="status-row">
+            <span data-i18n="storageMode">Storage mode</span>
+            <strong id="storage-mode">-</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="model-warning hidden" id="model-warning">
+        <strong data-i18n="modelNotLoaded">Trained model not loaded.</strong>
+        <span id="model-warning-text"></span>
+      </section>
+
+      <section class="user-strip">
+        <div class="login-panel" id="login-panel">
+          <div>
+            <strong data-i18n="userLogin">User Login</strong>
+            <span data-i18n="loginHelp">Login with mobile or email before reporting road damage.</span>
+          </div>
+          <input id="login-name" type="text" placeholder="Full name required" data-i18n-placeholder="nameRequired" required />
+          <input id="login-contact" type="text" placeholder="Email or mobile number" data-i18n-placeholder="emailOrMobile" />
+          <button id="login-button" type="button" data-i18n="login">Login</button>
+        </div>
+        <div class="login-panel hidden" id="user-panel">
+          <div>
+            <strong id="user-name">Logged in</strong>
+            <span id="user-contact"></span>
+          </div>
+          <button id="logout-button" type="button" class="secondary" data-i18n="logout">Logout</button>
+        </div>
+      </section>
+
+      <nav class="dashboard-shortcuts" aria-label="Dashboard sections">
+        <a class="shortcut-link shortcut-dashboard" href="#dashboard" data-i18n="navDashboard">Dashboard</a>
+        <a class="shortcut-link shortcut-live" href="#live-camera-panel" data-i18n="liveCamera">Live Camera Feed</a>
+        <a class="shortcut-link shortcut-analytics" href="#analytics-panel" data-i18n="hazardAnalytics">Hazard Analytics</a>
+        <a class="shortcut-link shortcut-map" href="#hazard-map-panel" data-i18n="hazardMap">Hazard Map</a>
+        <a class="shortcut-link shortcut-report" href="#report-complaint-panel" data-i18n="navComplaint">Report Complaint</a>
+        <a class="shortcut-link shortcut-gov" href="#gov-portal-panel" data-i18n="navGovPortal">Gov Portal</a>
+        <a class="shortcut-link shortcut-table" href="#detections-panel" data-i18n="recentDetections">Recent Detections</a>
+      </nav>
+
+      <section class="grid">
+        <article class="panel video-panel" id="live-camera-panel">
+          <div class="panel-head">
+            <h2 data-i18n="liveCamera">Live Camera Feed</h2>
+            <div class="actions">
+              <button id="start-camera" data-i18n="startCamera">Start Camera</button>
+              <button id="toggle-scan" class="secondary" data-i18n="startDetection">Start Detection</button>
+            </div>
+          </div>
+          <div class="live-status-row">
+            <span class="live-pill live-off" id="detection-state">Detection OFF</span>
+            <label class="language-picker">
+              <span data-i18n="language">Language</span>
+              <select id="language-select">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="te">Telugu</option>
+                <option value="ta">Tamil</option>
+                <option value="kn">Kannada</option>
+                <option value="ml">Malayalam</option>
+              </select>
+            </label>
+          </div>
+          <div class="video-wrap">
+            <video id="video" autoplay playsinline muted></video>
+            <canvas id="overlay"></canvas>
+          </div>
+          <p class="helper" id="camera-message" data-i18n="cameraHelp">
+            Allow camera and location access to begin live pothole monitoring.
+          </p>
+        </article>
+
+        <article class="panel stats-panel" id="analytics-panel">
+          <div class="panel-head">
+            <h2 data-i18n="hazardAnalytics">Hazard Analytics</h2>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <span data-i18n="totalHazards">Total Hazards</span>
+              <strong id="total-count">0</strong>
+            </div>
+            <div class="stat">
+              <span data-i18n="highRisk">High Risk</span>
+              <strong id="high-count">0</strong>
+            </div>
+            <div class="stat">
+              <span data-i18n="mediumRisk">Medium Risk</span>
+              <strong id="medium-count">0</strong>
+            </div>
+            <div class="stat">
+              <span data-i18n="lowRisk">Low Risk</span>
+              <strong id="low-count">0</strong>
+            </div>
+          </div>
+          <div class="alert-box" id="latest-alert">No active road warning.</div>
+          <div class="route-recommendations">
+            <div class="mini-head">
+              <h3 data-i18n="recommendedRoutes">Recommended Routes</h3>
+              <span id="route-count">Checking roads...</span>
+            </div>
+            <div class="route-list" id="route-list"></div>
+          </div>
+        </article>
+
+        <article class="panel map-panel" id="hazard-map-panel">
+          <div class="panel-head">
+            <h2 data-i18n="hazardMap">Hazard Map</h2>
+          </div>
+          <div class="safe-route-controls">
+            <label>
+              <span data-i18n="from">From</span>
+              <input id="route-from" type="text" placeholder="Current location or city" data-i18n-placeholder="fromPlaceholder" />
+            </label>
+            <label>
+              <span data-i18n="to">To</span>
+              <input id="route-to" type="text" placeholder="Destination city or place" data-i18n-placeholder="toPlaceholder" />
+            </label>
+            <button id="find-safe-route" type="button" data-i18n="findSafeRoute">Find Safe Route</button>
+          </div>
+          <div class="safe-route-message" id="safe-route-message">
+            Enter source and destination to get a safer road recommendation.
+          </div>
+          <div id="map"></div>
+        </article>
+
+        <article class="panel report-panel" id="report-complaint-panel">
+          <div class="panel-head">
+            <h2 data-i18n="reportOfficer">Report To Road Officer</h2>
+          </div>
+          <div class="officer-box">
+            <strong id="officer-department">Road Maintenance Department</strong>
+            <span id="officer-contact">Reports are stored for officer review.</span>
+          </div>
+          <div class="report-form">
+            <label>
+              <span data-i18n="damageType">Damage type</span>
+              <select id="report-type">
+                <option value="pothole" data-i18n="pothole">Pothole</option>
+                <option value="road-crack" data-i18n="roadCrack">Road crack</option>
+                <option value="speed-breaker" data-i18n="speedBreaker">Unsafe speed breaker</option>
+                <option value="road-damage" data-i18n="roadDamage">Other road damage</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="severity">Severity</span>
+              <select id="report-severity">
+                <option value="high" data-i18n="high">High</option>
+                <option value="medium" selected data-i18n="medium">Medium</option>
+                <option value="low" data-i18n="low">Low</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="notes">Notes</span>
+              <textarea id="report-notes" rows="3" placeholder="Example: Large pothole near bus stop" data-i18n-placeholder="notesPlaceholder"></textarea>
+            </label>
+            <label class="image-upload-field">
+              <span data-i18n="roadImage">Geotagged road image</span>
+              <input id="report-image" type="file" accept="image/*" capture="environment" />
+              <small id="report-image-status" data-i18n="roadImageHelp">Upload a road situation photo. Current GPS will be attached when available.</small>
+            </label>
+            <button id="submit-report" type="button" data-i18n="submitReport">Submit Report</button>
+          </div>
+          <div class="safe-route-message" id="report-message">
+            Login and allow location to send a road-damage report.
+          </div>
+          <div class="damage-analytics">
+            <div class="mini-head">
+              <h3 data-i18n="complaintGraphs">Complaint & Damage Graphs</h3>
+              <span id="complaint-total">0</span>
+            </div>
+            <div class="graph-grid">
+              <div class="graph-card">
+                <strong data-i18n="complaintsToOfficer">Complaints to officer</strong>
+                <div class="bar-chart" id="complaint-chart"></div>
+              </div>
+              <div class="graph-card">
+                <strong data-i18n="damageBySeverity">Damage by severity</strong>
+                <div class="bar-chart" id="severity-chart"></div>
+              </div>
+            </div>
+            <div class="geo-damage-list" id="geo-damage-list"></div>
+          </div>
+          <div class="report-list" id="report-list"></div>
+        </article>
+
+        <article class="panel gov-portal-panel" id="gov-portal-panel">
+          <div class="panel-head">
+            <h2 data-i18n="govPortalTitle">Official Government Complaint Portal</h2>
+            <span class="portal-badge" data-i18n="verifiedPortal">Verified citizen service</span>
+          </div>
+          <div class="gov-portal">
+            <div class="gov-hero">
+              <span class="gov-emblem">GOV</span>
+              <div>
+                <strong data-i18n="roadAuthority">Road Maintenance Authority</strong>
+                <p data-i18n="portalHelp">
+                  Registered users can track every submitted road-damage complaint with complaint ID, review status, and officer notification state.
+                </p>
+              </div>
+            </div>
+            <div class="portal-summary">
+              <div>
+                <span data-i18n="registeredComplaints">Registered complaints</span>
+                <strong id="portal-total">0</strong>
+              </div>
+              <div>
+                <span data-i18n="underReview">Under review</span>
+                <strong id="portal-review">0</strong>
+              </div>
+              <div>
+                <span data-i18n="officerUpdated">Officer updated</span>
+                <strong id="portal-sent">0</strong>
+              </div>
+            </div>
+          </div>
+          <div class="portal-login-message" id="portal-login-message" data-i18n="portalLoginHelp">
+            Login with your registered email or mobile number to view complaint status.
+          </div>
+          <div class="complaint-status-list" id="complaint-status-list"></div>
+        </article>
+
+        <article class="panel table-panel" id="detections-panel">
+          <div class="panel-head">
+            <h2 data-i18n="recentDetections">Recent Detections</h2>
+            <span id="hazard-data-count">Loading saved data...</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="type">Type</th>
+                  <th data-i18n="severity">Severity</th>
+                  <th data-i18n="confidence">Confidence</th>
+                  <th data-i18n="gps">GPS</th>
+                  <th data-i18n="time">Time</th>
+                </tr>
+              </thead>
+              <tbody id="hazard-rows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <canvas id="capture" hidden></canvas>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="../static/js/app.js"></script>
+  </body>
+</html>

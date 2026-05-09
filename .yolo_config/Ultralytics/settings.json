@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\rajes\\Desktop\\New folder (4)\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "65667f8007a2d90694911dbe152022b837bbb8560c0b431a95ec0a127512c9a4",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}
